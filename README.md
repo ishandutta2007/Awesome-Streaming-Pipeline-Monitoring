@@ -68,9 +68,9 @@ Sorted by **company valuation/revenue (descending)** — largest enterprises fir
 
 ## 🔓 Open-Source GitHub Projects
 
-Sorted by **GitHub stars (descending)** — most popular first. Each badge links to the repo's stargazers page.
+Sorted by **GitHub_Stars (descending)** — most popular first. Each badge links to the repo's stargazers page.
 
-| ⭐ Stars | 🔧 Project | 📝 Description | 🔗 Link |
+| ⭐ GitHub_Stars | 🔧 Project | 📝 Description | 🔗 Link |
 |---------|-----------|----------------|---------|
 | [![Grafana Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) | **Grafana** | Industry-standard open-source visualization and alerting platform widely used to build unified streaming NOC dashboards combining broker JMX, lag, and processor metrics. | [grafana/grafana](https://github.com/grafana/grafana) |
 | [![Kafka UI Stars](https://img.shields.io/github/stars/provectus/kafka-ui?style=social&color=white)](https://github.com/provectus/kafka-ui/stargazers) | **Kafka UI** (`provectus/kafka-ui`) | Popular, fast open-source web UI for managing and monitoring Apache Kafka clusters, inspecting topics/messages, tracking consumer group lag, and managing schemas. | [provectus/kafka-ui](https://github.com/provectus/kafka-ui) |
